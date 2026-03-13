@@ -1,0 +1,37 @@
+QComboBox {
+	color: white;	
+	background: #424242;
+}
+QComboBox:editable {
+	background: #424242;
+	color: white;
+	selection-background-color: #78787d;
+}
+QComboBox QAbstractItemView {
+	color: white;	
+	background: #78787d;
+	selection-color: #FFFFFF;
+	selection-background-color: #78787d;
+}
+QComboBox:!editable:on, QComboBox::drop-down:editable:on {
+	color: white;	
+	background: #424242;
+}
+QFontComboBox {
+	color: white;	
+	background-color: #424242;
+}
+QPushButton {
+	color: white;	
+	background-color: #424242;
+}
+QLabel {
+	color: white;
+}
+QScrollArea {
+	background: #424242;
+}
+QLineEdit {
+	background: #78787d;
+	color: white;
+}

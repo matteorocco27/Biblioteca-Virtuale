@@ -1,0 +1,33 @@
+<RCC>
+    <qresource prefix="/IMG">
+        <file>biblioteca.png</file>
+        <file>dvd2.jpg</file>
+        <file>dvd1.jpg</file>
+        <file>cd2.jpg</file>
+        <file>cd1.jpg</file>
+        <file>rivista2.jpg</file>
+        <file>rivista1.jpg</file>
+        <file>libro2.jpg</file>
+        <file>libro1.jpg</file>
+        <file>forrestgump.jpg</file>
+        <file>matrix.jpg</file>
+        <file>titanic.jpg</file>
+        <file>godfather.jpg</file>
+        <file>inception.jpg</file>
+        <file>nevermind.jpg</file>
+        <file>backinblack.jpg</file>
+        <file>abbeyroad.jpg</file>
+        <file>thriller.jpg</file>
+        <file>darkside.jpg</file>
+        <file>forbes.jpg</file>
+        <file>vogue.jpg</file>
+        <file>time.jpg</file>
+        <file>rollingstone.jpg</file>
+        <file>natgeo.jpg</file>
+        <file>nome_rosa.jpg</file>
+        <file>pride.jpg</file>
+        <file>hp1.jpg</file>
+        <file>lotr.jpg</file>
+        <file>1984.jpg</file>
+    </qresource>
+</RCC>

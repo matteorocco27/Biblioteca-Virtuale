@@ -1,0 +1,222 @@
+[
+    {
+        "anno": 1949,
+        "autore": "George Orwell",
+        "classe": "Libro",
+        "digitale": false,
+        "editore": "Secker & Warburg",
+        "immagine": ":/IMG/1984.jpg",
+        "prezzo": 12.99,
+        "titolo": "1984",
+        "volumi": 1
+    },
+    {
+        "anno": 1954,
+        "autore": "J.R.R. Tolkien",
+        "classe": "Libro",
+        "digitale": false,
+        "editore": "Allen & Unwin",
+        "immagine": ":/IMG/lotr.jpg",
+        "prezzo": 29.99,
+        "titolo": "Il Signore degli Oggetti",
+        "volumi": 3
+    },
+    {
+        "anno": 1997,
+        "autore": "J.K. Rowling",
+        "classe": "Libro",
+        "digitale": false,
+        "editore": "Salani Editore",
+        "immagine": ":/IMG/hp1.jpg",
+        "prezzo": 15.9,
+        "titolo": "Harry Potter e la Pietra Polimorfica",
+        "volumi": 1
+    },
+    {
+        "anno": 1813,
+        "autore": "Jane Austen",
+        "classe": "Libro",
+        "digitale": false,
+        "editore": "T. Egerton",
+        "immagine": ":/IMG/pride.jpg",
+        "prezzo": 10.5,
+        "titolo": "Orgoglio e Pregiudizio",
+        "volumi": 1
+    },
+    {
+        "anno": 1980,
+        "autore": "Umberto Eco",
+        "classe": "Libro",
+        "digitale": false,
+        "editore": "Bompiani",
+        "immagine": ":/IMG/nome_rosa.jpg",
+        "prezzo": 18,
+        "titolo": "Il nome della classe",
+        "volumi": 1
+    },
+    {
+        "anno": 2024,
+        "autore": "Bruce Wayne",
+        "cadenza": "Mensile",
+        "categoria": "Scienza e Tecnologia",
+        "classe": "Rivista",
+        "immagine": ":/IMG/natgeo.jpg",
+        "numero": 230,
+        "prezzo": 5.99,
+        "titolo": "National Geographic"
+    },
+    {
+        "anno": 2024,
+        "autore": "Aldo Baglio",
+        "cadenza": "Quotidiano",
+        "categoria": "Attualità",
+        "classe": "Rivista",
+        "immagine": ":/IMG/rollingstone.jpg",
+        "numero": 1345,
+        "prezzo": 6.5,
+        "titolo": "Rolling Stone"
+    },
+    {
+        "anno": 2024,
+        "autore": "John Snow",
+        "cadenza": "Settimanale",
+        "categoria": "Attualità",
+        "classe": "Rivista",
+        "immagine": ":/IMG/time.jpg",
+        "numero": 989,
+        "prezzo": 7.99,
+        "titolo": "RunTime"
+    },
+    {
+        "anno": 2024,
+        "autore": "Tony Stark",
+        "cadenza": "Mensile",
+        "categoria": "Moda e Lifestyle",
+        "classe": "Rivista",
+        "immagine": ":/IMG/vogue.jpg",
+        "numero": 567,
+        "prezzo": 8.5,
+        "titolo": "Vogue"
+    },
+    {
+        "anno": 2024,
+        "autore": "Ash Ketchum",
+        "cadenza": "Quotidiano",
+        "categoria": "Economia e Finanza",
+        "classe": "Rivista",
+        "immagine": ":/IMG/forbes.jpg",
+        "numero": 800,
+        "prezzo": 9.99,
+        "titolo": "Forbes"
+    },
+    {
+        "anno": 1973,
+        "autore": "Pink Floyd",
+        "casa_discografica": "Harvest Records",
+        "classe": "Cd",
+        "durata": 43,
+        "immagine": ":/IMG/darkside.jpg",
+        "ntracce": 10,
+        "prezzo": 15.99,
+        "titolo": "Private Side of the Moon"
+    },
+    {
+        "anno": 1982,
+        "autore": "Michael Jackson",
+        "casa_discografica": "Epic Records",
+        "classe": "Cd",
+        "durata": 42,
+        "immagine": ":/IMG/thriller.jpg",
+        "ntracce": 9,
+        "prezzo": 18.99,
+        "titolo": "Thriller"
+    },
+    {
+        "anno": 1969,
+        "autore": "The Beatles",
+        "casa_discografica": "Apple Records",
+        "classe": "Cd",
+        "durata": 47,
+        "immagine": ":/IMG/abbeyroad.jpg",
+        "ntracce": 17,
+        "prezzo": 16.5,
+        "titolo": "Abbey Road"
+    },
+    {
+        "anno": 1980,
+        "autore": "AC/DC",
+        "casa_discografica": "Atlantic Records",
+        "classe": "Cd",
+        "durata": 42,
+        "immagine": ":/IMG/backinblack.jpg",
+        "ntracce": 10,
+        "prezzo": 14.99,
+        "titolo": "Back in Black"
+    },
+    {
+        "anno": 1991,
+        "autore": "Nirvana",
+        "casa_discografica": "DGC Records",
+        "classe": "Cd",
+        "durata": 49,
+        "immagine": ":/IMG/nevermind.jpg",
+        "ntracce": 12,
+        "prezzo": 17.5,
+        "titolo": "Nevermind"
+    },
+    {
+        "anno": 2010,
+        "autore": "Christopher Nolan",
+        "classe": "Dvd",
+        "genere": "Fantascienza",
+        "immagine": ":/IMG/inception.jpg",
+        "prezzo": 9.99,
+        "protagonista": "Leonardo DiCaprio",
+        "regista": "Christopher Nolan",
+        "titolo": "Incapsulation"
+    },
+    {
+        "anno": 1972,
+        "autore": "Mario Puzo",
+        "classe": "Dvd",
+        "genere": "Drammatico",
+        "immagine": ":/IMG/godfather.jpg",
+        "prezzo": 14.99,
+        "protagonista": "Marlon Brando",
+        "regista": "Francis Ford Coppola",
+        "titolo": "Il Parent"
+    },
+    {
+        "anno": 1997,
+        "autore": "James Cameron",
+        "classe": "Dvd",
+        "genere": "Drammatico",
+        "immagine": ":/IMG/titanic.jpg",
+        "prezzo": 12.5,
+        "protagonista": "Leonardo Di Caprio",
+        "regista": "James Cameron",
+        "titolo": "QTitanic"
+    },
+    {
+        "anno": 1999,
+        "autore": "Massimo Marchiori",
+        "classe": "Dvd",
+        "genere": "Fantascienza",
+        "immagine": ":/IMG/matrix.jpg",
+        "prezzo": 11.99,
+        "protagonista": "Keanu Reeves",
+        "regista": "Wachowski Sisters",
+        "titolo": "Matrix"
+    },
+    {
+        "anno": 1994,
+        "autore": "Robert Zemeckis",
+        "classe": "Dvd",
+        "genere": "Drammatico",
+        "immagine": ":/IMG/forrestgump.jpg",
+        "prezzo": 13.5,
+        "protagonista": "Tom Hanks",
+        "regista": "Robert Zemeckis",
+        "titolo": "Forrest Cast"
+    }
+]
